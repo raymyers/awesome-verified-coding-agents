@@ -62,6 +62,7 @@ Tool use is a high-leverage point: regardless of what the LLM outputs, verified 
 **In production:** [Stakpak](https://stakpak.dev/) uses a [policy enforcer](https://stakpak.gitbook.io/docs/how-it-works/warden-guardrails) built on [Cedar](https://www.cedarpolicy.com/en). Cedar has a formally [verified reference implementation](https://arxiv.org/abs/2407.01688v1) in Lean 4, differential-tested against the production Rust implementation.
 
 ### Restricted Agents by Design
+- [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — drop-in recorder that sits between your agent and the model provider.
 
 Get assurance not by verifying code, but by construction — limiting the agent's power:
 
