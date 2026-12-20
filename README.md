@@ -109,6 +109,7 @@ Each tool an agent uses (file editors, refactoring operations, search) can be in
 | [Kimina-Prover Preview](https://github.com/MoonshotAI/Kimina-Prover-Preview) | Large formal reasoning models with reinforcement learning |
 | [AlphaGeometry](https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/) | Olympiad-level AI system for geometry |
 | [Intent Formalization Survey — RiSE Group](https://risemsr.github.io/blog/2026-03-05-shuvendu-intent-formalization/) | Survey of intent formalization approaches by MSR's RiSE group; instructive introduction to verification for those newer to the field |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
